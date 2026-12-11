@@ -5,20 +5,21 @@ export const site = {
   email: "hello@laglabs.ai",
   locale: "en_US",
   language: "en",
-  title: "laglabs | Real work. Real revenue.",
+  title: "laglabs | License your data to AI labs.",
   shortTitle: "laglabs",
-  tagline: "Real work. Real revenue.",
+  tagline: "License your data to AI labs.",
   description:
-    "Real work. Real revenue. laglabs licenses de-identified operational data from companies to frontier AI labs, on terms you approve, while you keep ownership.",
+    "laglabs helps companies license operational records and proprietary datasets to AI labs for training and evaluation. You choose the data, buyers and terms.",
   ogDescription:
-    "Your company’s everyday work is the data AI labs need. License it on your terms.",
+    "License your operational records and proprietary datasets to AI labs. You choose what to share and how the buyer can use it.",
   summary:
-    "laglabs sources real operational data from companies (support tickets, CRM history, orders, project trails and internal documents), de-identifies it and licenses it to frontier AI labs for training and evaluation. Companies approve the scope and keep ownership; labs get consented data with clean provenance.",
+    "laglabs helps companies earn revenue by licensing operational and proprietary data to AI labs. Examples include resolved support tickets, inspection images and expert annotations. We help assess fit, prepare the dataset and negotiate permitted uses and payment.",
   keywords: [
     "AI training data",
     "license company data",
     "monetize business data",
     "operational data for AI",
+    "proprietary datasets",
     "data licensing for AI",
     "enterprise data monetization",
     "de-identified data",

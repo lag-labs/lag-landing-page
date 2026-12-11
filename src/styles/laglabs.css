@@ -769,7 +769,7 @@
   }
   .role-tabs {
     display: grid;
-    grid-template-columns: 1fr 1fr 1.25fr 1.45fr;
+    grid-template-columns: 1fr 1fr;
     border-bottom: 1px solid var(--color-line-strong);
   }
   .role-tab {
@@ -1650,9 +1650,6 @@
     }
     .section-heading > p br {
       display: none;
-    }
-    .role-tabs {
-      grid-template-columns: 1fr 1fr 1.25fr 1.5fr;
     }
     .role-tab {
       font-size: 14px;

@@ -14,14 +14,14 @@ export const nav = [
 
 export const hero = {
   eyebrow: "Company data for frontier AI",
-  heading: { lines: ["Real work.", "Real revenue."], accent: "revenue" },
+  heading: { lines: ["License your data", "to AI labs."], accent: "AI labs" },
   description: {
-    before:
-      "AI labs need to learn how real companies run. We turn the records your team already creates into ",
-    strong: "licensed, de-identified datasets",
-    after: ", and a new line of revenue for you.",
+    before: "We help companies earn revenue from their ",
+    strong: "operational and proprietary data",
+    after:
+      ". We find interested AI labs and help you agree on what they can use and what they pay.",
   },
-  primaryCta: "See what your data is worth",
+  primaryCta: "Discuss your dataset",
   secondaryCta: "See what qualifies",
   note: "You approve every dataset. You keep ownership.",
   visualLabel:
@@ -47,12 +47,12 @@ export const intro = {
   index: "01 /",
   eyebrow: "The opportunity",
   heading: {
-    lines: ["AI has read the internet.", "It hasn’t seen your work."],
-    accent: "It hasn’t seen your work.",
+    lines: ["A ticket shows the fix.", "An inspection shows the fault."],
+    accent: "An inspection shows the fault.",
   },
   paragraphs: [
-    "Frontier models learned from what’s public. What they still miss is how work actually gets done: the ticket that escalated, the order that changed, the decision behind the document.",
-    "Your company records that every day, in the tools you already use. We help you license it to AI labs, carefully and on your terms, as revenue from work you’ve already done.",
+    "A support ticket can show which fix resolved a complaint. An inspection image paired with an engineer’s finding can help a lab test whether a model spots the same defect. In both cases, the outcome gives the record its value.",
+    "We start with a description of the records or collections you have the rights to license. Together we identify what a lab could learn from them, what needs to stay private and which uses you would consider.",
   ],
 };
 
@@ -81,49 +81,8 @@ export type DataSource = {
 
 export const dataSources: DataSource[] = [
   {
-    id: "support",
-    tab: "Support",
-    badge: "SUPPORT AND SERVICE DATA",
-    headline: ["Every ticket is a lesson", "in how problems get solved."],
-    description:
-      "Real conversations, escalations and resolutions show AI how good service works, including the hard cases nobody would think to write down.",
-    examples: [
-      "Ticket histories and resolution notes",
-      "Email and chat threads with customers",
-      "Escalations, macros and help center articles",
-    ],
-    cta: {
-      label: "License your support data",
-      subject: "Licensing our support data",
-    },
-    workflow: {
-      icon: "chat",
-      title: "From help desk to dataset",
-      steps: [
-        {
-          icon: "sliders",
-          title: "You choose the scope",
-          detail: "Which systems, which years, what stays out",
-          tag: { label: "Scope", tone: "neutral" },
-        },
-        {
-          icon: "spark",
-          title: "laglabs prepares the data",
-          detail: "Extract → de-identify → structure",
-        },
-        {
-          icon: "person",
-          title: "You approve before it moves",
-          detail: "Review samples, then sign the license",
-          tag: { label: "Approval", tone: "green" },
-        },
-      ],
-      outcome: "Licensed on your terms. Paid as agreed.",
-    },
-  },
-  {
     id: "operations",
-    tab: "Operations",
+    tab: "Operational data",
     badge: "OPERATIONS AND BACK OFFICE DATA",
     headline: [
       "Orders, invoices, exceptions.",
@@ -132,9 +91,9 @@ export const dataSources: DataSource[] = [
     description:
       "The everyday paperwork of a company shows AI how processes run end to end, across documents, systems and the people who keep them moving.",
     examples: [
-      "Orders, invoices and purchase records",
+      "Orders, invoice corrections and fulfillment outcomes",
       "Scheduling, dispatch and project trails",
-      "Process documents, checklists and SOPs",
+      "Support tickets, incident reports and resolution notes",
     ],
     cta: {
       label: "License your operations data",
@@ -166,85 +125,42 @@ export const dataSources: DataSource[] = [
     },
   },
   {
-    id: "sales",
-    tab: "Sales & CRM",
-    badge: "SALES AND CRM DATA",
-    headline: ["Deals won and lost.", "Decisions AI can learn from."],
+    id: "proprietary",
+    tab: "Proprietary datasets",
+    badge: "RESEARCH AND SPECIALIST COLLECTIONS",
+    headline: ["What your team measured,", "labeled or collected."],
     description:
-      "Pipeline history captures judgment in motion: who was contacted, what changed and why a deal moved forward or stalled.",
+      "A collection built for your industry can help a lab train or test a model on a specialist task. How you gathered the data and what each label means are part of its value.",
     examples: [
-      "CRM history and pipeline changes",
-      "Proposals, quotes and follow-ups",
-      "Account notes and handoffs between teams",
+      "Inspection images paired with expert findings",
+      "Instrument readings linked to test results",
+      "Curated industry catalogs with specialist annotations",
     ],
     cta: {
-      label: "License your sales data",
-      subject: "Licensing our sales and CRM data",
-    },
-    workflow: {
-      icon: "mail",
-      title: "From pipeline to dataset",
-      steps: [
-        {
-          icon: "sliders",
-          title: "You set the boundaries",
-          detail: "Leave out pricing, key accounts, anything",
-          tag: { label: "Scope", tone: "neutral" },
-        },
-        {
-          icon: "spark",
-          title: "laglabs structures the history",
-          detail: "De-identify → order events → document",
-        },
-        {
-          icon: "person",
-          title: "Your team reviews it",
-          detail: "Nothing is shared without your yes",
-          tag: { label: "Approval", tone: "green" },
-        },
-      ],
-      outcome: "Your history, licensed. Your edge, kept.",
-    },
-  },
-  {
-    id: "engineering",
-    tab: "Engineering & IT",
-    badge: "ENGINEERING AND IT DATA",
-    headline: ["Incidents, fixes and reviews.", "How software really ships."],
-    description:
-      "Issue trackers and incident reports show AI how teams debug, prioritize and recover, with the context and back and forth that public code never shows.",
-    examples: [
-      "Issue trackers and project boards",
-      "Incident reports and postmortems",
-      "Internal docs, runbooks and wikis",
-    ],
-    cta: {
-      label: "License your engineering data",
-      subject: "Licensing our engineering data",
+      label: "Discuss your proprietary dataset",
+      subject: "Licensing our proprietary dataset",
     },
     workflow: {
       icon: "file",
-      title: "From tracker to training set",
+      title: "From collection to license",
       steps: [
         {
           icon: "grid",
-          title: "You pick the projects",
-          detail: "Specific boards, teams or time ranges",
-          tag: { label: "Scope", tone: "neutral" },
+          title: "Describe the collection",
+          detail: "Subject, format, coverage and how you collected it",
         },
         {
-          icon: "spark",
-          title: "laglabs cleans and links it",
-          detail: "Strip secrets → de-identify → connect threads",
+          icon: "sliders",
+          title: "Define permitted uses",
+          detail: "Choose the subsets, buyers and uses you can authorize",
         },
         {
           icon: "person",
-          title: "You approve the final dataset",
-          detail: "Review before any lab sees a record",
-          tag: { label: "Approval", tone: "green" },
+          title: "Review the offer",
+          detail: "Agree on price, access and delivery before release",
         },
       ],
-      outcome: "Years of know-how, finally valued.",
+      outcome: "Your collection, licensed for an agreed use.",
     },
   },
 ];
@@ -252,10 +168,10 @@ export const dataSources: DataSource[] = [
 export const possibilities = {
   index: "02 /",
   eyebrow: "What qualifies",
-  heading: { lines: ["The work you already do.", "The data AI labs need."] },
+  heading: { lines: ["Which data can you license?"] },
   aside: [
-    "If your team works in software,",
-    "it’s already creating valuable data.",
+    "Explore records from daily operations",
+    "and collections built by specialists.",
   ],
   tabsLabel: "Explore the kinds of company data AI labs license",
   foot: "Examples, not a checklist. Every dataset is scoped with you.",
@@ -304,8 +220,8 @@ export const difference = {
   index: "04 /",
   eyebrow: "Your data, your terms",
   heading: {
-    lines: ["New revenue.", "Nothing given away."],
-    accent: "Nothing given away.",
+    lines: ["New revenue.", "You set the terms."],
+    accent: "You set the terms.",
   },
   text: "Licensing your data shouldn’t mean losing control of it. We built laglabs around the questions every owner asks first.",
   principles: [
@@ -321,7 +237,7 @@ export const difference = {
     },
     {
       icon: "file",
-      title: "A license, not a sale.",
+      title: "You keep ownership.",
       text: "You keep ownership. Labs get defined rights for defined uses, for an agreed period, written down before anything moves.",
     },
     {
@@ -345,8 +261,8 @@ export const labs = {
   points: [
     {
       icon: "grid",
-      title: "Real workflows.",
-      text: "Requests, decisions and exceptions across the systems companies actually use, in order and with context.",
+      title: "Records with context.",
+      text: "Trace a request through to its resolution, or evaluate a prediction against a measured result or an expert label.",
       label: "Beyond the public web",
     },
     {
@@ -382,11 +298,11 @@ export const faq = {
   items: [
     {
       q: "Why do AI labs pay for company data?",
-      a: "Because the public internet is largely used up, and it rarely shows how work really gets done. Labs need real records of businesses operating: requests, decisions, exceptions and outcomes across everyday tools. That data can’t be scraped or convincingly synthesized, so labs license it from the companies that create it.",
+      a: "Labs need examples with known outcomes to train and evaluate models. A resolved incident, a labeled image or a series of field measurements can supply evidence that is hard to find in public sources.",
     },
     {
       q: "What kinds of company data qualify?",
-      a: "Most of the records your team creates in software: support tickets, email and chat threads, CRM history, orders and invoices, project boards, incident reports and internal documents. Years of history across several systems are usually the most valuable. What labs need changes over time, so we start with a short conversation about what you have.",
+      a: "Operational records such as orders and support histories can qualify, as can proprietary collections such as annotated images, test results and industry catalogs. We look at coverage, quality, buyer demand and the rights you hold for the proposed use.",
     },
     {
       q: "Do we keep ownership of our data?",
@@ -398,7 +314,7 @@ export const faq = {
     },
     {
       q: "Will anyone know the data came from us?",
-      a: "Only if you agree to it. We don’t publish the names of the companies we work with, and buyers are introduced under confidentiality. Datasets are prepared so that your customers, employees and partners can’t be identified from the records.",
+      a: "Only if you agree to it. We don’t publish the names of the companies we work with, and buyers are introduced under confidentiality. We review identifying details with you and agree on exclusions before delivery.",
     },
     {
       q: "Could a lab use our data to compete with us?",
@@ -429,8 +345,8 @@ export const contact = {
   subject: "Licensing our company data",
   arrowLabel: "Email laglabs about licensing your company data",
   body: [
-    "Tell us about your company and your tools.",
-    "We’ll tell you what AI labs are looking for.",
+    "Tell us what you collect and how you collect it.",
+    "A description is enough for the first conversation.",
   ],
 };
 

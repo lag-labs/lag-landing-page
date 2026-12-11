@@ -78,31 +78,31 @@ export async function GET() {
         <div style={{ display: "flex", flexDirection: "column", flex: 1 }}>
           <div
             style={{
-              fontSize: 104,
+              fontSize: 82,
               fontWeight: 500,
               lineHeight: 1.05,
               letterSpacing: "-0.064em",
             }}
           >
-            Real work.
+            License your data
           </div>
           <div
             style={{
               display: "flex",
-              fontSize: 104,
+              fontSize: 82,
               fontWeight: 500,
               lineHeight: 1.05,
               letterSpacing: "-0.064em",
             }}
           >
-            Real&nbsp;
+            to&nbsp;
             <span
               style={{
                 color: brandStrong,
                 borderBottom: `4px solid ${brand}`,
               }}
             >
-              revenue
+              AI labs
             </span>
             .
           </div>
@@ -128,7 +128,7 @@ export async function GET() {
           color: muted,
         }}
       >
-        <span>Company data, licensed to frontier AI labs.</span>
+        <span>Operational records and proprietary datasets.</span>
         <span style={{ color: ink, fontWeight: 600 }}>On your terms</span>
       </div>
     </div>,

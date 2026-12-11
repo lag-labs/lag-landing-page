@@ -28,6 +28,7 @@ export function structuredData() {
           "Data licensing",
           "Data de-identification",
           "Operational data",
+          "Proprietary datasets",
           "Large language models",
         ],
         contactPoint: {
@@ -70,7 +71,8 @@ export function structuredData() {
         audience: [
           {
             "@type": "BusinessAudience",
-            audienceType: "Companies with operational data",
+            audienceType:
+              "Companies with operational records and proprietary datasets",
           },
           { "@type": "BusinessAudience", audienceType: "AI labs" },
         ],
@@ -81,7 +83,7 @@ export function structuredData() {
             "@type": "Offer",
             itemOffered: {
               "@type": "Service",
-              name: `${source.tab} data`,
+              name: source.tab,
               description: `${source.description} Examples: ${source.examples.join("; ")}.`,
             },
           })),
