@@ -5,7 +5,7 @@ Website for [laglabs.ai](https://laglabs.ai): company operational data, de-ident
 Next.js 16 (App Router, **static export**) · Tailwind CSS v4 · shadcn/ui (Base UI) · Biome · Bun · cheerio.
 
 ```bash
-bun install
+bun install --frozen-lockfile
 bun dev            # http://localhost:3000
 bun run build      # static site in out/ (islands → next build → strip-runtime → check-copy)
 bun run lint       # biome check
@@ -66,7 +66,7 @@ Keep it that way: no client components on marketing pages, all behaviour in `src
 
 ## Deploy
 
-**GitHub Pages** (live at [laglabs.ai](https://laglabs.ai)). `.github/workflows/pages-deploy.yml` lints, builds and publishes `out/` on every push to `main` (and once every 1 January, so the footer year stays current). `.github/workflows/ci.yml` runs the same lint and build on pull requests, plus `bun audit`. Dependabot (`.github/dependabot.yml`) proposes updates for the GitHub Actions; it cannot read Bun's lockfile yet, so update packages by hand (`bun outdated`). The repo's Pages source is **GitHub Actions** with custom domain `laglabs.ai` (HTTPS enforced); `public/CNAME` and `public/.nojekyll` are copied into the build. The repo is public (required for Pages on the free plan), so private material such as pricing and research lives in a separate private repository: never commit it here.
+**GitHub Pages** (live at [laglabs.ai](https://laglabs.ai)). `.github/workflows/pages-deploy.yml` lints, builds and publishes `out/` on every push to `main` (and once every 1 January, so the footer year stays current). `.github/workflows/ci.yml` also runs `bun audit` and `bun test` on pull requests. The scripts run Next.js and Biome with Bun. Dependabot (`.github/dependabot.yml`) proposes updates for GitHub Actions. Check package updates with `bun outdated`. The repo's Pages source is **GitHub Actions** with custom domain `laglabs.ai` (HTTPS enforced). `public/CNAME` and `public/.nojekyll` are copied into the build. Keep pricing and research in the separate private repository because this one is public.
 
 DNS (Cloudflare, DNS only): `A @` → `185.199.108.153`, `.109.153`, `.110.153`, `.111.153`; `AAAA @` → `2606:50c0:8000::153` … `8003::153`; `CNAME www` → `lag-labs.github.io`.
 

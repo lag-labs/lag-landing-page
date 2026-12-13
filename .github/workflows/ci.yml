@@ -32,6 +32,9 @@ jobs:
       - name: Lint
         run: bun run lint
 
+      - name: Test booking links
+        run: bun test
+
       - name: Build
         run: bun --bun run build
         env:
