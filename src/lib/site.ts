@@ -35,3 +35,12 @@ export function mailto(subject?: string) {
     ? `mailto:${site.email}?subject=${encodeURIComponent(subject)}`
     : `mailto:${site.email}`;
 }
+
+export function bookingUrl() {
+  const booking = process.env.NEXT_PUBLIC_BOOKING_URL?.trim();
+  return booking &&
+    URL.canParse(booking) &&
+    new URL(booking).protocol === "https:"
+    ? booking
+    : mailto("Book a call");
+}

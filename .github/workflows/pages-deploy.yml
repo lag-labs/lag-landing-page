@@ -39,6 +39,7 @@ jobs:
         run: bun --bun run build
         env:
           NEXT_TELEMETRY_DISABLED: 1
+          NEXT_PUBLIC_BOOKING_URL: ${{ vars.NEXT_PUBLIC_BOOKING_URL }}
 
       - uses: actions/configure-pages@v5
 

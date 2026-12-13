@@ -1565,7 +1565,10 @@
     .primary-nav .button {
       margin-left: 0;
       font-size: 14px;
-      gap: 16px;
+      padding-inline: 10px;
+    }
+    .primary-nav .button .icon {
+      display: none;
     }
     .hero {
       padding-top: 58px;
@@ -1820,9 +1823,6 @@
       min-height: 44px;
       padding: 8px 10px;
     }
-    .primary-nav .button .icon {
-      display: none;
-    }
     .js .primary-nav {
       position: absolute;
       inset: 72px 0 auto;
@@ -1847,6 +1847,7 @@
       min-height: 50px;
       font-size: 13px;
       margin-top: 20px;
+      gap: 16px;
     }
     .js .primary-nav .button .icon {
       display: block;

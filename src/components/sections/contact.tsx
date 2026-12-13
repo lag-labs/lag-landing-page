@@ -1,10 +1,14 @@
 import { Icon } from "@/components/brand/icon";
-import { Eyebrow, Headline, Lines } from "@/components/brand/primitives";
+import {
+  ButtonLink,
+  Eyebrow,
+  Headline,
+  Lines,
+} from "@/components/brand/primitives";
 import { contact } from "@/lib/content";
-import { mailto, site } from "@/lib/site";
+import { bookingUrl, mailto, site } from "@/lib/site";
 import { CopyEmail } from "./copy-email";
 
-// Direct email is the conversion path: no form backend, nothing simulated.
 export function Contact() {
   const href = mailto(contact.subject);
   return (
@@ -30,9 +34,14 @@ export function Contact() {
           <p>
             <Lines lines={contact.body} />
           </p>
-          <div className="contact-email">
-            <a href={href}>{site.email}</a>
-            <CopyEmail />
+          <div className="flex flex-wrap items-center gap-6">
+            <ButtonLink variant="dark" size="small" href={bookingUrl()}>
+              {contact.bookingLabel}
+            </ButtonLink>
+            <div className="contact-email">
+              <a href={href}>{site.email}</a>
+              <CopyEmail />
+            </div>
           </div>
         </div>
       </div>
