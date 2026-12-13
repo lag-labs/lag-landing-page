@@ -9,6 +9,7 @@ bun install
 bun dev            # http://localhost:3000
 bun run build      # static site in out/ (islands → next build → strip-runtime → check-copy)
 bun run lint       # biome check
+bun test           # booking links in the header and contact section
 bun run lint:fix   # biome check --write
 ```
 
@@ -78,7 +79,7 @@ docker run -d --name lag-landing-page -p 3000:8080 lag-landing-page
 
 ## Contact
 
-All CTAs are `mailto:` links to **hello@laglabs.ai** (no form backend, no tracking). Change it in `src/lib/site.ts`.
+Email links go to **hello@laglabs.ai**, set in `src/lib/site.ts`. Both “Book a call” links open an email to that address by default. To use a calendar, set `NEXT_PUBLIC_BOOKING_URL` to its public HTTPS URL before building. GitHub Pages reads the matching Actions variable. Docker accepts it as a build argument. Rebuild after changing it.
 
 ## Credits
 

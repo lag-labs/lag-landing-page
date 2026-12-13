@@ -186,7 +186,7 @@ export const approach = {
   steps: [
     {
       title: "Map what you have.",
-      text: "A short call about your systems, history and industry. We tell you what AI labs are looking for and what your data could be worth.",
+      text: "On a short call, we discuss what your data could be worth. Our desktop app for macOS can read storage totals and record counts from supported tools.",
       deliverable: "A clear picture, no commitment",
       icon: "diagonal",
     },
@@ -336,6 +336,7 @@ export const faq = {
 };
 
 export const contact = {
+  bookingLabel: "Book a call",
   eyebrow: "Let’s see what your data is worth",
   heading: {
     lines: ["What could your work", "teach the next model?"],

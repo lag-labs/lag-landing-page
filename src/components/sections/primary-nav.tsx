@@ -1,5 +1,6 @@
 import { ButtonLink } from "@/components/brand/primitives";
-import { nav } from "@/lib/content";
+import { contact, nav } from "@/lib/content";
+import { bookingUrl } from "@/lib/site";
 
 /**
  * Inline links on desktop; a disclosure menu at ≤600px once JavaScript runs
@@ -30,8 +31,8 @@ export function PrimaryNav({ base = "" }: { base?: string }) {
             {item.label}
           </a>
         ))}
-        <ButtonLink variant="dark" size="small" href={`${base}#contact`}>
-          Let’s talk
+        <ButtonLink variant="dark" size="small" href={bookingUrl()}>
+          {contact.bookingLabel}
         </ButtonLink>
       </nav>
     </>
